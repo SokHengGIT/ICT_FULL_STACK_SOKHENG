@@ -1,0 +1,16 @@
+body {
+    background-color: lightblue;
+}
+
+.Container {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    background-color: beige;
+}
+
+.Container .Item {
+    background-color: lightcoral;
+    margin: 5px;
+    padding: 10px;
+    text-align: center;
+}

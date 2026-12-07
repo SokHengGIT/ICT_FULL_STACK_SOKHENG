@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // let age=20;
+        // console.log(age);
+        // age = 21;
+        // console.log(age);
+
+        // const name = "Dara";
+        // // name = "Sokheng";
+        // console.log(name);
+
+        // const studentName = "Dara";
+        // const score = 90;
+        // const isPassed =  true;
+        // let subjects = ["HTML", "CSS", "Javascript"];
+        // console.log(subjects[0]);
+        // console.log(subjects.length);
+        // subjects[1] = "Tallwind CSS";
+        // subjects.push("React");
+        // console.log(subjects);
+        // const student = { name: "Dara", score: 90};
+        // const selectedStudent = null;
+        // let result;
+
+        // console.log(typeof studentName);
+        // console.log(typeof score);
+        // console.log(typeof isPassed);
+        // console.log(result);
+        // console.log(Array.isArray(subjects));
+        // console.log(studentName);
+        // console.log(score);
+        // console.log(student);
+        // console.log(subjects);
+
+        // function add(a,b){
+        //     return a+b;
+        // }
+        // console.log(add(10, 5));
+
+        // const add = (a, b) => {
+        //     return a + b;
+        // };
+        // console.log(add(10, 5));
+        
+
+        // const minus = (a, b) => {
+        //     return a - b;
+        // };
+        // console.log(minus(20, 5));
+
+        // const square = number => number * number;
+        // console.log(square (4));
+
+        // const multiply = (a ,b) => a * b;
+        // console.log(multiply(10, 10));
+
+
+
+        // const student = {
+        //     id: 1,
+        //     name: "Keo Dara",
+        //     address: {city: "Phnom Penh", country: "Cambodia"},
+        //     subjects: ["HTML", "Javascript"]
+        // };
+        // console.log(student.name);
+        // console.log(student.address.city);
+        // console.log(student.subjects[1]);
+
+        // const product = {
+        //     id: 1,
+        //     name: "iPhone",
+        //     price: "1399",
+        //     category: {id: 1, brand: "Apple", country: "USA"}
+        // }
+        // console.log(product.category.brand);
+        // console.log(product.category.country);
+        // console.log(product.name);
+
+        // HOMEWORK
+        const students = [
+            { id: 1, name: "Dara", score: 90 },
+            { id: 2, name: "Sokha", score: 45 },
+            { id: 3, name: "Bopha", score: 80 },
+            { id: 4, name: "Nita", score: 35 },
+            { id: 5, name: "Sophea", score: 70 }
+        ];
+
+        // Display all student
+        const names = students.map(student => student.name);
+        console.log("Names:", names);
+
+        // Passed students
+        const passed = students.filter(student => student.score >= 50);
+        console.log("Passed:", passed);
+
+        // Retrieve student ID 3
+        const found = students.find(student => student.id === 3);
+        console.log("Found:", found);
+        
+    </script>
+    
+</body>
+</html>
